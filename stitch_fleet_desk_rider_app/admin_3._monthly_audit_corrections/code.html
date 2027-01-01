@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Audit &amp; Corrections — UIND Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#1F4FD6',
+        'brand-amber': '#FFC52E',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0C4',
+        'on-warning-container': '#5B4300',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4FD6',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC32C',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#7E2700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A63600',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D9D9E0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FA',
+        'light-surface-container': '#EDEDF4',
+        'light-surface-container-high': '#E8E7EF',
+        'light-surface-container-highest': '#E2E2E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E0E1F3',
+        'light-on-surface-variant': '#434654',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3036',
+        'light-inverse-on-surface': '#F0F0F7',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002681',
+        'dark-primary-container': '#1F4FD6',
+        'dark-on-primary-container': '#CBD3FF',
+        'dark-secondary': '#FDC32C',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#DEA800',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#FFB59B',
+        'dark-on-tertiary': '#5C1A00',
+        'dark-tertiary-container': '#A63600',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111318',
+        'dark-on-background': '#E2E2E9',
+        'dark-surface': '#111318',
+        'dark-surface-dim': '#111318',
+        'dark-surface-bright': '#37393F',
+        'dark-surface-container-lowest': '#0C0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E2025',
+        'dark-surface-container-high': '#282A2F',
+        'dark-surface-container-highest': '#33353A',
+        'dark-on-surface': '#E2E2E9',
+        'dark-surface-variant': '#434654',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434654',
+        'dark-inverse-surface': '#E2E2E9',
+        'dark-inverse-on-surface': '#2E3036',
+        'dark-inverse-primary': '#2351D8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Barlow"', 'sans-serif'],
+        'headline': ['"Barlow"', 'sans-serif'],
+        'title': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent UIND Portal Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-[1024px] flex flex-col justify-between p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_gas_station</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-tight">UIND Portal</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Fleet Desk Module</span>
+          </div>
+        </div>
+
+        <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-md px-gutter-md min-h-[44px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../admin-riders-vehicles/AdminRidersVehicles.html" class="flex items-center gap-gutter-md px-gutter-md min-h-[44px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span>Riders &amp; Vehicles</span>
+          </a>
+          <a href="../admin-audit/AdminAudit.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md min-h-[44px] rounded-md bg-light-primary/10 text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">fact_check</span>
+            <span>Monthly Audit</span>
+          </a>
+          <a href="../admin-reports/AdminReports.html" class="flex items-center gap-gutter-md px-gutter-md min-h-[44px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assessment</span>
+            <span>Reports &amp; Logs</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-headline text-label-lg">TM</div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-title text-body-md text-light-on-surface truncate">Tariq Mahmood</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant truncate">Fleet &amp; Admin Lead</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-md text-light-on-surface">Monthly Audit &amp; Corrections</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Compare GPS fuel needed against PSO card litres, reconcile shared fills, and log corrections</p>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <label class="flex items-center gap-gutter-sm bg-light-surface-container-low px-gutter-md py-1.5 rounded border border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Allowed Diff %:</span>
+            <input type="number" value="10" class="w-16 min-h-[36px] px-2 rounded border border-light-outline bg-light-surface-container-lowest font-mono text-mono-md text-light-on-surface tabular-nums">
+          </label>
+          <button type="button" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload_file</span>
+            <span>Upload PSO Fuelink CSV</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="p-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Monthly Audit Table -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+          <header class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+            <h2 class="font-headline text-title-lg text-light-on-surface">December 2026 — Rider &amp; Vehicle Audit</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Difference % = (Fuel Used − Fuel Needed) / Fuel Needed × 100</span>
+          </header>
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">
+                <th class="px-gutter-lg py-gutter-md">Rider &amp; Vehicle</th>
+                <th class="px-gutter-md py-gutter-md">Rides</th>
+                <th class="px-gutter-md py-gutter-md">GPS km</th>
+                <th class="px-gutter-md py-gutter-md">Fuel Needed</th>
+                <th class="px-gutter-md py-gutter-md">Card Litres</th>
+                <th class="px-gutter-md py-gutter-md">Diff % &amp; Flags</th>
+                <th class="px-gutter-lg py-gutter-md">Audit Actions</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant font-body text-body-md">
+              <tr>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="font-title text-title-md">Bilal Ahmed</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Honda CD-70 · KHI-4821</div>
+                </td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">28</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">1,674 km</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">37.2 L</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">42.5 L</td>
+                <td class="px-gutter-md py-gutter-md">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">+14.2%</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Above tank size</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-wrap items-center gap-gutter-xs">
+                    <a href="../admin-ride-details/AdminRideDetails.html" class="inline-flex items-center px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-primary hover:bg-light-surface-container">View Ride Details</a>
+                    <button id="ask-rider-btn" type="button" class="px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm hover:bg-light-surface-container">Ask Rider to Explain</button>
+                    <button type="button" class="px-gutter-md min-h-[36px] rounded bg-light-primary text-light-on-primary font-label text-label-sm">Approve</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="font-title text-title-md">Usman Raza</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Suzuki GD-110 · KHI-6102</div>
+                </td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">19</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">920 km</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">24.2 L</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">26.0 L</td>
+                <td class="px-gutter-md py-gutter-md">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">+7.4%</span>
+                    <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">No PSO charge</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">No ride that day</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex flex-wrap items-center gap-gutter-xs">
+                    <a href="../admin-ride-details/AdminRideDetails.html" class="inline-flex items-center px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-primary hover:bg-light-surface-container">Inspect Ride #421 →</a>
+                    <button type="button" class="px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm hover:bg-light-surface-container">Ask Rider to Explain</button>
+                    <button type="button" class="px-gutter-md min-h-[36px] rounded bg-light-primary text-light-on-primary font-label text-label-sm">Approve</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="font-title text-title-md">Faisal Qureshi</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Suzuki GD-110 · KHI-3318</div>
+                </td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">34</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">1,710 km</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">45.0 L</td>
+                <td class="px-gutter-md py-gutter-md font-mono tabular-nums">46.8 L</td>
+                <td class="px-gutter-md py-gutter-md"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">+4.0%</span></td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span class="font-label text-label-sm text-success">Approved by Admin</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Rider Replies (Text & Voice) + Rider Correction Requests -->
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <section class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Rider Explanation Reply</h2>
+              <span id="ask-status-badge" class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Reply Received</span>
+            </div>
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface">Bilal Ahmed · KHI-4821</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Today, 11:48 AM</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface">&#34;Traffic diversion on Korangi Road added 14 km across 3 deliveries.&#34;</p>
+              <div class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                <button id="play-voice-btn" type="button" aria-label="Play rider voice message" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary shrink-0">
+                  <span id="play-voice-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+                </button>
+                <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="voice-progress" class="h-full bg-light-primary" style="width: 35%;"></div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0:12</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Rider Correction Requests</h2>
+              <span id="pending-req-badge" class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">2 Pending</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="req-row p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <div>
+                  <div class="font-title text-title-md">Usman Raza · PSO Fill Dec 22 (Vehicle)</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Requested: KHI-4821 → KHI-6102 · &#34;Used GD-110 that shift&#34;</div>
+                </div>
+                <div class="req-actions flex items-center gap-1.5 shrink-0">
+                  <button type="button" class="req-action-btn px-gutter-sm min-h-[36px] rounded bg-light-primary text-light-on-primary font-label text-label-sm" data-result="Accepted">Accept</button>
+                  <button type="button" class="req-action-btn px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm" data-result="Declined">Decline</button>
+                </div>
+              </div>
+              <div class="req-row p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <div>
+                  <div class="font-title text-title-md">Faisal Qureshi · Ride PO-88390 (Place)</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Requested: Saddar → Clifton Hub · &#34;Selected wrong drop-off&#34;</div>
+                </div>
+                <div class="req-actions flex items-center gap-1.5 shrink-0">
+                  <button type="button" class="req-action-btn px-gutter-sm min-h-[36px] rounded bg-light-primary text-light-on-primary font-label text-label-sm" data-result="Accepted">Accept</button>
+                  <button type="button" class="req-action-btn px-gutter-sm min-h-[36px] rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm" data-result="Declined">Decline</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Two-column: Admin Correction & Removal + PSO Shared Card Reconciliation -->
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <!-- Admin Correction Panel (with Audit History preservation) -->
+          <section id="correction-panel" class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Admin Correction &amp; Removal</h2>
+              <a href="../admin-ride-details/AdminRideDetails.html" class="font-label text-label-sm text-light-primary hover:underline">Open Ride #418 →</a>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Record Type</span>
+                <select id="correction-type-select" class="min-h-[44px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md">
+                  <option selected>Rides</option>
+                  <option>Fuel Fills</option>
+                  <option>Vehicles</option>
+                  <option>Places</option>
+                  <option>Riders</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Target Record</span>
+                <select class="min-h-[44px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md">
+                  <option selected>Ride PO-88412 · Bilal Ahmed</option>
+                  <option>Fuel Fill 6.2 L · PSO Korangi</option>
+                  <option>Vehicle KHI-4821 (Honda CD-70)</option>
+                  <option>Place: Korangi Hub</option>
+                </select>
+              </label>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface">Corrected Value</span>
+              <input type="text" value="14.6 km" class="min-h-[44px] px-gutter-md rounded border border-light-outline font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface">Reason (Required for Correction or Removal)</span>
+              <input id="admin-reason-input" type="text" required placeholder="Enter audit reason..." value="Verified against GPS route" class="min-h-[44px] px-gutter-md rounded border border-light-outline font-body text-body-md">
+            </label>
+            <p id="admin-reason-error" hidden class="font-body text-body-sm text-light-error">A reason is required to correct or remove any record.</p>
+            <div class="flex items-center gap-gutter-sm">
+              <button id="save-correction-btn" type="button" class="min-h-[44px] px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                Save Correction to Audit Log
+              </button>
+              <button id="remove-record-btn" type="button" class="min-h-[44px] px-gutter-lg rounded border border-light-error bg-light-error-container text-light-on-error-container font-label text-label-lg hover:opacity-90">
+                Remove Record
+              </button>
+            </div>
+          </section>
+
+          <!-- PSO Shared Card Reconciliation + Add Fill Manually -->
+          <section class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">PSO Shared Card Reconciliation</h2>
+              <button id="toggle-manual-fill-btn" type="button" class="inline-flex items-center gap-1 min-h-[36px] px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-primary hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span>Add Fill Manually</span>
+              </button>
+            </div>
+
+            <!-- Add Fill Manually Form -->
+            <div id="manual-fill-form" hidden class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface">Add Fill Manually</span>
+              <div class="grid grid-cols-2 gap-gutter-xs">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Rider</span>
+                  <select id="manual-rider" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-sm">
+                    <option>Bilal Ahmed</option>
+                    <option>Usman Raza</option>
+                    <option>Faisal Qureshi</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Vehicle</span>
+                  <select id="manual-vehicle" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-sm">
+                    <option>Honda CD-70 (KHI-4821)</option>
+                    <option>Suzuki GD-110 (KHI-6102)</option>
+                    <option>Suzuki GD-110 (KHI-3318)</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Card</span>
+                  <input id="manual-card" type="text" value="PSO •••• 7412" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-mono text-mono-sm">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Date</span>
+                  <input id="manual-date" type="date" value="2026-12-24" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-mono text-mono-sm">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Station</span>
+                  <input id="manual-station" type="text" placeholder="Station" value="PSO Korangi" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-sm">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Litres</span>
+                  <input id="manual-litres" type="number" step="0.1" value="5.5" placeholder="Litres" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-mono text-mono-sm">
+                </label>
+              </div>
+              <button id="save-manual-fill-btn" type="button" class="self-end min-h-[36px] px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-sm">Save Fill</button>
+            </div>
+
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md">PSO Clifton · 6.5 L (Unmatched Charge)</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Card •••• 7412 · Dec 24, 10:42 AM · Both rider &amp; vehicle required</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <select id="pso-rider-select" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-sm">
+                  <option value>Select Rider...</option>
+                  <option value="Bilal Ahmed">Bilal Ahmed</option>
+                  <option value="Usman Raza">Usman Raza</option>
+                  <option value="Faisal Qureshi">Faisal Qureshi</option>
+                </select>
+                <select id="pso-vehicle-select" class="min-h-[40px] px-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-sm">
+                  <option value>Select Vehicle...</option>
+                  <option value="Honda CD-70 (KHI-4821)">Honda CD-70 (KHI-4821)</option>
+                  <option value="Suzuki GD-110 (KHI-6102)">Suzuki GD-110 (KHI-6102)</option>
+                  <option value="Suzuki GD-110 (KHI-3318)">Suzuki GD-110 (KHI-3318)</option>
+                </select>
+                <button id="match-pso-btn" type="button" class="min-h-[40px] px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm">Match Charge</button>
+              </div>
+              <p id="pso-match-error" hidden class="font-body text-body-sm text-light-error">Both rider and vehicle are required to match this PSO charge.</p>
+            </div>
+
+            <div id="pso-list-end" class="p-gutter-md rounded-md bg-success-container border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div>
+                <div class="font-title text-title-md text-on-success-container">Auto-Matched: PSO Korangi · 6.2 L</div>
+                <div class="font-body text-body-sm text-on-success-container">Replaced Bilal Ahmed&#39;s pending fill (no double count)</div>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-on-success-container" aria-hidden="true">check_circle</span>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById('ask-rider-btn').addEventListener('click', (e) => {
+        e.target.textContent = 'Query Sent to Rider';
+        document.getElementById('ask-status-badge').textContent = 'Awaiting Reply';
+      });
+      let playing = false;
+      document.getElementById('play-voice-btn').addEventListener('click', () => {
+        playing = !playing;
+        document.getElementById('play-voice-icon').textContent = playing ? 'pause' : 'play_arrow';
+        document.getElementById('voice-progress').style.width = playing ? '78%' : '35%';
+      });
+
+      let pendingReqs = 3;
+      const pendingBadge = document.getElementById('pending-req-badge');
+      document.querySelectorAll('.req-action-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const row = btn.closest('.req-row');
+          const res = btn.getAttribute('data-result');
+          const cls = res === 'Accepted'
+            ? 'px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm'
+            : 'px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm';
+          row.querySelector('.req-actions').innerHTML = '<span class="' + cls + '">' + res + '</span>';
+          pendingReqs = Math.max(0, pendingReqs - 1);
+          pendingBadge.textContent = pendingReqs + ' Pending';
+        });
+      });
+
+      document.getElementById('toggle-manual-fill-btn').addEventListener('click', () => {
+        const f = document.getElementById('manual-fill-form');
+        f.hidden = !f.hidden;
+      });
+      document.getElementById('save-manual-fill-btn').addEventListener('click', () => {
+        const rider = document.getElementById('manual-rider').value;
+        const veh = document.getElementById('manual-vehicle').value;
+        const station = document.getElementById('manual-station').value || 'PSO Station';
+        const litres = document.getElementById('manual-litres').value || '0';
+        const card = document.createElement('div');
+        card.className = 'p-gutter-md rounded-md bg-success-container border border-light-outline-variant flex items-center justify-between gap-gutter-md';
+        card.innerHTML = '<div><div class="font-title text-title-md text-on-success-container">Manual Fill Added: ' + station + ' · ' + litres + ' L</div><div class="font-body text-body-sm text-on-success-container">' + rider + ' · ' + veh + '</div></div><span class="material-symbols-outlined text-[20px] text-on-success-container" aria-hidden="true">check_circle</span>';
+        document.getElementById('pso-list-end').insertAdjacentElement('afterend', card);
+        document.getElementById('manual-fill-form').hidden = true;
+      });
+
+      document.getElementById('match-pso-btn').addEventListener('click', (e) => {
+        const rider = document.getElementById('pso-rider-select').value;
+        const vehicle = document.getElementById('pso-vehicle-select').value;
+        const err = document.getElementById('pso-match-error');
+        if (!rider || !vehicle) {
+          err.hidden = false;
+          return;
+        }
+        err.hidden = true;
+        e.target.textContent = 'Matched';
+        e.target.disabled = true;
+      });
+
+      const reasonInput = document.getElementById('admin-reason-input');
+      const reasonErr = document.getElementById('admin-reason-error');
+      function hasReason() {
+        if (!reasonInput.value.trim()) {
+          reasonErr.hidden = false;
+          reasonInput.focus();
+          return false;
+        }
+        reasonErr.hidden = true;
+        return true;
+      }
+      document.getElementById('save-correction-btn').addEventListener('click', (e) => {
+        if (!hasReason()) return;
+        e.target.textContent = 'Saved to Change History';
+        e.target.className = 'min-h-[44px] px-gutter-lg rounded bg-success text-on-success font-label text-label-lg';
+      });
+      document.getElementById('remove-record-btn').addEventListener('click', (e) => {
+        if (!hasReason()) return;
+        e.target.textContent = 'Removed (Logged in History)';
+        e.target.disabled = true;
+      });
+    })();
+  </script>
+
+
+</body></html>
